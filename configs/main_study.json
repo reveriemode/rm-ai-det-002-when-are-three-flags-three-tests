@@ -1,0 +1,78 @@
+{
+  "study_id": "RM-AI-DET-002",
+  "stage": "main_study",
+  "description": "Pre-specified main study and paired B1/B2 whole-document upgrade across 525 pre-2022 groups, 60 whole-document controls, and 362 AITDNA co-writing sessions.",
+  "corpora": {
+    "long_docs": {
+      "docs": 150,
+      "helsinki": 75,
+      "pmc": 75,
+      "windows_per_doc": 18,
+      "whole_doc_e2": 75,
+      "trio_b1_b2": 30
+    },
+    "stack_exchange": {
+      "authors": 200,
+      "answers_per_author": 5,
+      "cross_site_authors": 40,
+      "matched_rb_3tool": 55,
+      "account_id_mod2": 0
+    },
+    "pelic": {
+      "students": 175,
+      "essays_per_student": 5,
+      "license": "CC BY-NC-ND (zero text redistributed)"
+    },
+    "aitdna": {
+      "participants": 99,
+      "multi_session_participants": 88,
+      "sessions": 362,
+      "human_only_sessions": 95
+    }
+  },
+  "edit_bands": {
+    "E1": {
+      "min_ratio": 0.15,
+      "max_ratio": 0.25
+    },
+    "E2": {
+      "min_ratio": 0.25,
+      "max_ratio": 0.4
+    },
+    "RB-Complete": {
+      "continuation_share_min": 0.45,
+      "continuation_share_max": 0.55
+    },
+    "RB-Rewrite": {
+      "min_ratio_exclusive": 0.5
+    }
+  },
+  "primary_tests": {
+    "null_margin_rho": 0.05,
+    "null_margin_ratio": 2.0,
+    "alpha": 0.05,
+    "family_correction": "holm_bonferroni",
+    "dust_clamp_floor": 1e-06,
+    "n_folds": 5,
+    "n_shuffles": 10000,
+    "n_bootstrap": 2000
+  },
+  "detectors": [
+    "pangram-4.2",
+    "sapling-20261210",
+    "aiornot-v2",
+    "editlens-roberta",
+    "editlens-qwen3-4b",
+    "modernbert-raid",
+    "binoculars-falcon-7b",
+    "fast-detectgpt-gpt-neo-2.7b"
+  ],
+  "results_paths": {
+    "kill_test_report": "results/kill_test/report.json",
+    "main_analysis": "results/main/main_analysis_results.json",
+    "option1_upgrade": "results/main/option1_upgrade_results.json",
+    "cold_review_supplement": "results/main/cold_review_supplement.json",
+    "untouched_solo_150": "results/main/untouched_solo_150_summary.json",
+    "self_prose_gate": "results/main/self_prose_gate_002.json"
+  }
+}

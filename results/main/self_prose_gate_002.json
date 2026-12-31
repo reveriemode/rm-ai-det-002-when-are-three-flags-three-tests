@@ -1,0 +1,288 @@
+{
+  "utc": "2026-12-31T09:43:45Z",
+  "tex_path": "paper/main.tex",
+  "tex_sha256": "1d1ae89ebe87f971b47e2f71dd8d522c665fa8ec34f45704e330a341efb4ba2e",
+  "min_words": 50,
+  "threshold": 0.25,
+  "n_paragraphs_scored": 27,
+  "n_passing": 27,
+  "n_failing": 0,
+  "all_paragraphs_pass": true,
+  "editlens_mean": 0.1033,
+  "editlens_max": 0.2478,
+  "modernbert_raid_mean": 0.0209,
+  "modernbert_raid_max": 0.0328,
+  "failing_paragraphs": [],
+  "all_paragraphs": [
+    {
+      "para_index": 1,
+      "lines": "L59-L59",
+      "word_count": 201,
+      "editlens_score": 0.1435,
+      "modernbert_raid_p_ai": 0.0154,
+      "max_score": 0.1435,
+      "passes_le_025": true,
+      "preview": "Single AI-detector flags can be wrong, so schools and conferences are advised to wait for two or three ..."
+    },
+    {
+      "para_index": 2,
+      "lines": "L65-L65",
+      "word_count": 158,
+      "editlens_score": 0.183,
+      "modernbert_raid_p_ai": 0.0181,
+      "max_score": 0.183,
+      "passes_le_025": true,
+      "preview": "Whole-paper window screening. Because one AI-detector flag can flag non-native or copyedited prose, conferences and universities are advised ..."
+    },
+    {
+      "para_index": 3,
+      "lines": "L67-L67",
+      "word_count": 97,
+      "editlens_score": 0.1211,
+      "modernbert_raid_p_ai": 0.0147,
+      "max_score": 0.1211,
+      "passes_le_025": true,
+      "preview": "Three-strikes portfolios and two-detector checks. In December 2025, Narayanan et al. showed that a 1-in-10,000 per-essay false-positive rate ..."
+    },
+    {
+      "para_index": 4,
+      "lines": "L112-L112",
+      "word_count": 240,
+      "editlens_score": 0.082,
+      "modernbert_raid_p_ai": 0.0202,
+      "max_score": 0.082,
+      "passes_le_025": true,
+      "preview": "Where strict rules hold and where review triggers accumulate. Saha et al. found single-window flag rates of 3.1% ..."
+    },
+    {
+      "para_index": 5,
+      "lines": "L116-L116",
+      "word_count": 80,
+      "editlens_score": 0.0448,
+      "modernbert_raid_p_ai": 0.0228,
+      "max_score": 0.0448,
+      "passes_le_025": true,
+      "preview": "RQ1 (Windows within one paper): Scanning 75 E2 papers whole pushes 5 of 75 papers (6.7%, 14.77-fold* [3.66 ..."
+    },
+    {
+      "para_index": 6,
+      "lines": "L117-L117",
+      "word_count": 85,
+      "editlens_score": 0.0864,
+      "modernbert_raid_p_ai": 0.0202,
+      "max_score": 0.0864,
+      "passes_le_025": true,
+      "preview": "RQ2 (Submissions by one writer): Under one Claude editor, 0 of 3 isolated tests reject rho <= 0.05 ..."
+    },
+    {
+      "para_index": 7,
+      "lines": "L118-L118",
+      "word_count": 62,
+      "editlens_score": 0.1959,
+      "modernbert_raid_p_ai": 0.0211,
+      "max_score": 0.1959,
+      "passes_le_025": true,
+      "preview": "RQ3 (Confirmation across two detectors): Pangram 4.2 and Sapling jointly flag 302 of 4,502 (6.71%) E2 texts (2.18-fold*). ..."
+    },
+    {
+      "para_index": 8,
+      "lines": "L119-L119",
+      "word_count": 56,
+      "editlens_score": 0.085,
+      "modernbert_raid_p_ai": 0.0328,
+      "max_score": 0.085,
+      "passes_le_025": true,
+      "preview": "RQ4 (Repairs under partial violations): Paper-wide count k >= 11 (5/75 [6.7%] All-E2) catches 12 of 30 (40.0%) ..."
+    },
+    {
+      "para_index": 9,
+      "lines": "L125-L125",
+      "word_count": 143,
+      "editlens_score": 0.1177,
+      "modernbert_raid_p_ai": 0.0164,
+      "max_score": 0.1177,
+      "passes_le_025": true,
+      "preview": "AI-edited benchmarks and correlated errors. Existing studies of AI-edited and mixed text measure error rates one document at ..."
+    },
+    {
+      "para_index": 10,
+      "lines": "L127-L127",
+      "word_count": 145,
+      "editlens_score": 0.2478,
+      "modernbert_raid_p_ai": 0.0154,
+      "max_score": 0.2478,
+      "passes_le_025": true,
+      "preview": "Version shifts and writer-clustered evasion. Comparing detector generations requires care. On 14,990 substantially edited student essays in the ..."
+    },
+    {
+      "para_index": 11,
+      "lines": "L132-L132",
+      "word_count": 159,
+      "editlens_score": 0.0839,
+      "modernbert_raid_p_ai": 0.0197,
+      "max_score": 0.0839,
+      "passes_le_025": true,
+      "preview": "For n binary unit flags Y_1, dots, Y_n in 0, 1 (n = 18 paper windows or n ..."
+    },
+    {
+      "para_index": 12,
+      "lines": "L139-L139",
+      "word_count": 50,
+      "editlens_score": 0.0368,
+      "modernbert_raid_p_ai": 0.0193,
+      "max_score": 0.0368,
+      "passes_le_025": true,
+      "preview": "Scripted human originals predate 2022, use salted HMAC-SHA256 hashes, pass running-prose lint stripping markup, tables, citations, lists, and ..."
+    },
+    {
+      "para_index": 13,
+      "lines": "L167-L167",
+      "word_count": 132,
+      "editlens_score": 0.1394,
+      "modernbert_raid_p_ai": 0.019,
+      "max_score": 0.1394,
+      "passes_le_025": true,
+      "preview": "Retry escalation, editing-model mechanics, and claim checks. Per NeurIPS Table 4, E1 (15 to 25%) models \"clearly permissible\" ..."
+    },
+    {
+      "para_index": 14,
+      "lines": "L171-L171",
+      "word_count": 209,
+      "editlens_score": 0.0921,
+      "modernbert_raid_p_ai": 0.0274,
+      "max_score": 0.0921,
+      "passes_le_025": true,
+      "preview": "We scored Pangram 4.2 (9,750 solo calls incl. a 150-unit stratified untouched sample [50 non-B1 windows, 50 SE, ..."
+    },
+    {
+      "para_index": 15,
+      "lines": "L173-L173",
+      "word_count": 136,
+      "editlens_score": 0.1352,
+      "modernbert_raid_p_ai": 0.026,
+      "max_score": 0.1352,
+      "passes_le_025": true,
+      "preview": "Manifests, fold hashes, prompts, and baseline scripts were locally SHA-256 hash-frozen before paid scoring (not on OSF; Table ..."
+    },
+    {
+      "para_index": 16,
+      "lines": "L180-L180",
+      "word_count": 175,
+      "editlens_score": 0.1276,
+      "modernbert_raid_p_ai": 0.0196,
+      "max_score": 0.1276,
+      "passes_le_025": true,
+      "preview": "Isolated windows versus whole-document scans. In isolated 100-word E2 calls, Pangram 4.2 triggered Flag_Review on 301 of 2,677 ..."
+    },
+    {
+      "para_index": 17,
+      "lines": "L276-L276",
+      "word_count": 106,
+      "editlens_score": 0.0646,
+      "modernbert_raid_p_ai": 0.0215,
+      "max_score": 0.0646,
+      "passes_le_025": true,
+      "preview": "Segment merging, variance decomposition, and boundary spill versus suggestive d = 2 bleed. Untouched B1 papers average 1.1 ..."
+    },
+    {
+      "para_index": 18,
+      "lines": "L278-L278",
+      "word_count": 159,
+      "editlens_score": 0.0641,
+      "modernbert_raid_p_ai": 0.0244,
+      "max_score": 0.0641,
+      "passes_le_025": true,
+      "preview": "Comparing the 360 outer E2 windows (w0..5, w12..17) in B2 against All-E2 under -j alignment separates boundary spill ..."
+    },
+    {
+      "para_index": 19,
+      "lines": "L282-L282",
+      "word_count": 182,
+      "editlens_score": 0.0845,
+      "modernbert_raid_p_ai": 0.0202,
+      "max_score": 0.0845,
+      "passes_le_025": true,
+      "preview": "Single-tool portfolios and Sapling copyedit flags. Under one Claude E2 editor (Table 1), Pangram 4.2 triggered 0 of ..."
+    },
+    {
+      "para_index": 20,
+      "lines": "L317-L317",
+      "word_count": 155,
+      "editlens_score": 0.0801,
+      "modernbert_raid_p_ai": 0.0278,
+      "max_score": 0.0801,
+      "passes_le_025": true,
+      "preview": "Editing-model choice persists within matched sentence-rewrite bands. Across the 55 matched SE writers in E2 (Table 1, Figure ..."
+    },
+    {
+      "para_index": 21,
+      "lines": "L319-L319",
+      "word_count": 96,
+      "editlens_score": 0.0491,
+      "modernbert_raid_p_ai": 0.0203,
+      "max_score": 0.0491,
+      "passes_le_025": true,
+      "preview": "Whole-text AI versus AI-Generated segments on violations. Pre-specified solo Flag_Strict tested whole-text prediction_short == \"AI\", missing 263 of ..."
+    },
+    {
+      "para_index": 22,
+      "lines": "L369-L369",
+      "word_count": 159,
+      "editlens_score": 0.092,
+      "modernbert_raid_p_ai": 0.0225,
+      "max_score": 0.092,
+      "passes_le_025": true,
+      "preview": "Across 4,502 Claude E2 units, Pangram 4.2 (Flag_Review) and Sapling (>= 0.5) correlate at Spearman r = 0.480 ..."
+    },
+    {
+      "para_index": 23,
+      "lines": "L405-L405",
+      "word_count": 199,
+      "editlens_score": 0.0661,
+      "modernbert_raid_p_ai": 0.0233,
+      "max_score": 0.0661,
+      "passes_le_025": true,
+      "preview": "Zero-trigger baselines, matched-escalation counts, and post-flag Appeal Replay. Across N = 75 All-E2 papers (Table 1), zero-trigger checks ..."
+    },
+    {
+      "para_index": 24,
+      "lines": "L410-L410",
+      "word_count": 109,
+      "editlens_score": 0.0828,
+      "modernbert_raid_p_ai": 0.0225,
+      "max_score": 0.0828,
+      "passes_le_025": true,
+      "preview": "Equity and institutional due process. Inside PELIC, first-language spread on copyedits is inconclusive: across the five >= 10-student ..."
+    },
+    {
+      "para_index": 25,
+      "lines": "L415-L415",
+      "word_count": 76,
+      "editlens_score": 0.1064,
+      "modernbert_raid_p_ai": 0.02,
+      "max_score": 0.1064,
+      "passes_le_025": true,
+      "preview": "Escalate on AI-Generated segments (AI Detected), not whole-text AI labels or post-flag replay, with version history if small ..."
+    },
+    {
+      "para_index": 26,
+      "lines": "L421-L421",
+      "word_count": 144,
+      "editlens_score": 0.0947,
+      "modernbert_raid_p_ai": 0.0181,
+      "max_score": 0.0947,
+      "passes_le_025": true,
+      "preview": "Limitations. Scripted originals predate 2022 to avoid LLM contamination, so they can overlap training data, and Pangram scored ..."
+    },
+    {
+      "para_index": 27,
+      "lines": "L423-L423",
+      "word_count": 71,
+      "editlens_score": 0.0811,
+      "modernbert_raid_p_ai": 0.0152,
+      "max_score": 0.0811,
+      "passes_le_025": true,
+      "preview": "Ethics, licenses, and reproducibility. No human subjects were recruited, IDs use salted HMAC-SHA256 hashes (salt off-repo), violation arms ..."
+    }
+  ]
+}

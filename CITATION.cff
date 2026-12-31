@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or paper in your research, please cite it using the metadata below."
+title: "When Are Three Flags Three Tests? Repeated AI-Detector Flags Within a Paper, Across a Writer's Work, and Across Detectors"
+type: software
+authors:
+  - family-names: "Khan"
+    given-names: "Mohammed Sameer"
+    affiliation: "Reverie Mode"
+    email: "sameer@reveriemode.org"
+license: "MIT"
+url: "https://reveriemode.org/research/ai-detection/002-when-are-three-flags-three-tests"
+repository-code: "https://github.com/reveriemode/rm-ai-det-002-when-are-three-flags-three-tests"
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "Khan"
+      given-names: "Mohammed Sameer"
+      affiliation: "Reverie Mode"
+  title: "When Are Three Flags Three Tests? Repeated AI-Detector Flags Within a Paper, Across a Writer's Work, and Across Detectors"
+  year: 2027
+  institution:
+    name: "Reverie Mode"

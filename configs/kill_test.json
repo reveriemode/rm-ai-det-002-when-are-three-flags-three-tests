@@ -1,0 +1,35 @@
+{
+  "study_id": "RM-AI-DET-002",
+  "stage": "kill_test",
+  "description": "Pre-specified feasibility pre-study (680 E2 units; 40 papers x 15w + 20 History SE x 4; zero overlap with main study).",
+  "groups": {
+    "long_docs": 40,
+    "windows_per_doc": 15,
+    "se_authors": 20,
+    "answers_per_author": 4
+  },
+  "retired_exclusions": {
+    "long_docs": 40,
+    "se_author_hashes": 21
+  },
+  "edit_band": {
+    "arm": "E2",
+    "min_ratio": 0.25,
+    "max_ratio": 0.4
+  },
+  "detectors": [
+    "pangram-4.2",
+    "sapling-20261210",
+    "editlens-roberta",
+    "modernbert-raid"
+  ],
+  "go_thresholds": {
+    "min_review_flags": 34,
+    "min_score_icc": 0.05,
+    "min_lower_95_bound": 0.0
+  },
+  "prompt_hashes_sha256": {
+    "e2_system_prompt": "f222fe6b3845befe8e0652f1e5ea90de978261340c780dee5a5f8d62d8a2bd42",
+    "claim_check_system_prompt": "a2751735a3a0be03bdad22c6049e66eabb5b6e27e2b6e1a7b6a1cad0833215c5"
+  }
+}

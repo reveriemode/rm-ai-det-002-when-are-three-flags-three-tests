@@ -1,0 +1,87 @@
+{
+  "utc": "2026-12-31T09:15:50Z",
+  "vendor": "pangram",
+  "model": "pangram-4.2",
+  "verified_version_all_records": true,
+  "records_total": 152,
+  "untouched_records": 150,
+  "sentinel_records": 2,
+  "new_live_post_calls": 152,
+  "d21_conservative_credits_ledger": 352,
+  "d21_hard_cap_credits": 450,
+  "shared_account_usd_delta": 17.6,
+  "shared_account_credits_delta_exact": 352.0,
+  "max_sentinel_abs_score_drift": 0.0,
+  "strata_summary": {
+    "all_150": {
+      "n": 150,
+      "untouched_whole_ai_strict": 0,
+      "untouched_any_ai_gen_segment": 0,
+      "untouched_flag_review": 0,
+      "untouched_mean_score": 0.0,
+      "untouched_sapling_05": 0,
+      "paired_e2_whole_ai_strict": 0,
+      "paired_e2_any_ai_gen_segment": 0,
+      "paired_e2_flag_review": 22
+    },
+    "solo_paper_window": {
+      "n": 50,
+      "untouched_whole_ai_strict": 0,
+      "untouched_any_ai_gen_segment": 0,
+      "untouched_flag_review": 0,
+      "untouched_mean_score": 0.0,
+      "untouched_sapling_05": 0,
+      "paired_e2_whole_ai_strict": 0,
+      "paired_e2_any_ai_gen_segment": 0,
+      "paired_e2_flag_review": 6
+    },
+    "solo_paper_window_helsinki": {
+      "n": 25,
+      "untouched_whole_ai_strict": 0,
+      "untouched_any_ai_gen_segment": 0,
+      "untouched_flag_review": 0,
+      "untouched_mean_score": 0.0,
+      "untouched_sapling_05": 0,
+      "paired_e2_whole_ai_strict": 0,
+      "paired_e2_any_ai_gen_segment": 0,
+      "paired_e2_flag_review": 2
+    },
+    "solo_paper_window_pmc": {
+      "n": 25,
+      "untouched_whole_ai_strict": 0,
+      "untouched_any_ai_gen_segment": 0,
+      "untouched_flag_review": 0,
+      "untouched_mean_score": 0.0,
+      "untouched_sapling_05": 0,
+      "paired_e2_whole_ai_strict": 0,
+      "paired_e2_any_ai_gen_segment": 0,
+      "paired_e2_flag_review": 4
+    },
+    "solo_se_answer": {
+      "n": 50,
+      "untouched_whole_ai_strict": 0,
+      "untouched_any_ai_gen_segment": 0,
+      "untouched_flag_review": 0,
+      "untouched_mean_score": 0.0,
+      "untouched_sapling_05": 0,
+      "paired_e2_whole_ai_strict": 0,
+      "paired_e2_any_ai_gen_segment": 0,
+      "paired_e2_flag_review": 7
+    },
+    "solo_pelic_essay": {
+      "n": 50,
+      "untouched_whole_ai_strict": 0,
+      "untouched_any_ai_gen_segment": 0,
+      "untouched_flag_review": 0,
+      "untouched_mean_score": 0.0,
+      "untouched_sapling_05": 0,
+      "paired_e2_whole_ai_strict": 0,
+      "paired_e2_any_ai_gen_segment": 0,
+      "paired_e2_flag_review": 9
+    }
+  },
+  "manifest_no_text_sha256": "03fb239a50d4ac33aedaa82d31468dbdc8207a9ae3534b48a8af5c8310dd6c0a",
+  "export_path": "experiments/main/scores/pangram_untouched_solo_152.jsonl",
+  "export_sha256": "095abab1f9579d9936598fd442dcc24e16bf5066784704138a6656a3c365b457",
+  "elapsed_s": 412.16
+}

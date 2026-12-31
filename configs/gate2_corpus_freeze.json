@@ -1,0 +1,204 @@
+{
+  "utc": "2026-12-29T18:10:12Z",
+  "paper": "002-three-flags-not-three-tests",
+  "gate": "Gate 2 Corpus Build, 5-Fold Assignment, and Subset Freeze ($0.00)",
+  "paid_api_calls": 0,
+  "usd_spent": 0.0,
+  "kill_test_exclusions_verified": {
+    "excluded_long_docs": 40,
+    "excluded_se_author_hashes": 21,
+    "overlap_with_main_study": 0
+  },
+  "fold_prefix": "paper002-fold-v1:",
+  "subset_prefix": "paper002-main-sub-v1:",
+  "fold_group_counts": {
+    "long_docs_150": {
+      "0": 29,
+      "1": 35,
+      "2": 25,
+      "3": 30,
+      "4": 31
+    },
+    "se_authors_200": {
+      "0": 43,
+      "1": 28,
+      "2": 51,
+      "3": 29,
+      "4": 49
+    },
+    "pelic_students_175": {
+      "0": 24,
+      "1": 27,
+      "2": 45,
+      "3": 46,
+      "4": 33
+    },
+    "aitdna_participants_99": {
+      "0": 20,
+      "1": 19,
+      "2": 22,
+      "3": 18,
+      "4": 20
+    }
+  },
+  "corpora": {
+    "corpus1_long_docs": {
+      "total_docs": 150,
+      "helsinki_docs": 75,
+      "pmc_docs": 75,
+      "total_windows": 2700,
+      "total_credits_e2_solo": 2700,
+      "e1_docs": 40,
+      "whole_doc_e2_docs": 75,
+      "cross_editor_and_rb_docs": 30,
+      "helsinki_build": {
+        "existing_non_kt_18w_docs": 57,
+        "newly_extracted_unique_author_18w_docs": 28,
+        "locked_primary_docs": 75,
+        "locked_reserve_docs": 10
+      },
+      "pmc_build": {
+        "existing_d1_non_kt_18w_docs": 55,
+        "existing_d1_extra_18w_docs": 2,
+        "newly_fetched_pmc_18w_docs": 32,
+        "locked_primary_docs": 75,
+        "locked_reserve_docs": 10
+      },
+      "sha256": "7e1d9e69eee0d5e2c1229948977e198804390f76c34260730c2d6d39ce4dfc80",
+      "reserves_sha256": "68bdac5cc804b4a4367e81b77ccb1c946918e011495ef298a1b17eaf0fcf0def"
+    },
+    "corpus2_se_authors": {
+      "sites_parsed": [
+        "history",
+        "politics",
+        "philosophy",
+        "literature",
+        "economics",
+        "law",
+        "writers",
+        "hsm",
+        "linguistics",
+        "skeptics",
+        "academia",
+        "mythology",
+        "interpersonal",
+        "workplace",
+        "christianity",
+        "genealogy"
+      ],
+      "clean_250_295w_pre2022_single_editor_answers_by_site": {
+        "history": 395,
+        "politics": 860,
+        "philosophy": 1961,
+        "literature": 93,
+        "economics": 320,
+        "law": 1147,
+        "writers": 1498,
+        "hsm": 131,
+        "linguistics": 794,
+        "skeptics": 98,
+        "academia": 0,
+        "mythology": 38,
+        "interpersonal": 896,
+        "workplace": 0,
+        "christianity": 866,
+        "genealogy": 128
+      },
+      "qualifying_even_non_kt_cross_site_authors": 106,
+      "qualifying_even_non_kt_total_authors": 272,
+      "locked_primary_authors": 200,
+      "locked_cross_site_authors": 40,
+      "locked_within_or_pooled_authors": 160,
+      "locked_units": 1000,
+      "total_credits_e2": 3000,
+      "e1_authors": 60,
+      "cross_editor_rb_replay_55_authors": 55,
+      "redteam_40_authors": 40,
+      "reserve_authors": 25,
+      "sha256": "fdac3bc13642b418dd5fb22dbff7b05746398ecafd2e920cf5a9c2f48004d3e6",
+      "reserves_sha256": "c6de1a83f3f47060d7884bfb1de4480467842c96be9eb511dc8d4df993c86d3b"
+    },
+    "corpus3_pelic_students": {
+      "version_1_rows_scanned": 41589,
+      "clean_250_295w_essays": 3523,
+      "qualifying_students_5_prompts": 273,
+      "locked_primary_students": 175,
+      "locked_units": 875,
+      "total_credits_e2": 2625,
+      "e1_students": 50,
+      "distinct_level_l1_cells": 26,
+      "reserve_students": 15,
+      "sha256": "e5f86ddccbe2d9cff9e5558f69bb6c27c70a72a65c4a6fcb144607e075cac0c0",
+      "reserves_sha256": "e2ef7d97cc79a4873b01c89fc48509ffc5e2441c46d6dfd61b26e9492dfe8087"
+    },
+    "corpus4_aitdna_sessions": {
+      "sessions": 362,
+      "unique_participants": 99,
+      "participants_with_ge_2_sessions": 88,
+      "total_words_ws": 145901,
+      "total_billing_words": 148999,
+      "total_pangram_credits": 1671,
+      "pangram_credits_cap": 1850,
+      "sha256": "ac0dd801a07076c4bdbe6702e664725ab9b503f4b15d29de16d5146302621460"
+    }
+  },
+  "version_sentinels": {
+    "sentinel_unit_count": 15,
+    "credits_per_batch": 35,
+    "planned_batches": 7,
+    "total_sentinel_credits": 245,
+    "window_1cr_unit_ids": [
+      "helsinki_D2_m17_w00",
+      "helsinki_D2_p00_w00",
+      "helsinki_D2_m59_w00",
+      "pmc_D1_m50_w00",
+      "pmc_D1_x_PMC9030675_w00"
+    ],
+    "essay_3cr_unit_ids": [
+      "se_author_71b4e4244b0e995ffb54_a00",
+      "se_author_5be081c634d339e8e9d0_a00",
+      "se_author_8a5d2e25a01aa4b6626b_a00",
+      "se_author_9e05da7b7edee218ff6d_a00",
+      "se_author_30aaeab1c360ef8ebac9_a00",
+      "pelic_student_e067cb6324db7cc3ab3e_e00",
+      "pelic_student_67066586320fab7e96db_e00",
+      "pelic_student_ca2826bc81dd76502ae7_e00",
+      "pelic_student_d61c412f324b87c3ebe8_e00",
+      "pelic_student_e7a4901d3baca2e45808_e00"
+    ],
+    "all_sentinel_base_unit_ids": [
+      "helsinki_D2_m17_w00",
+      "helsinki_D2_p00_w00",
+      "helsinki_D2_m59_w00",
+      "pmc_D1_m50_w00",
+      "pmc_D1_x_PMC9030675_w00",
+      "se_author_71b4e4244b0e995ffb54_a00",
+      "se_author_5be081c634d339e8e9d0_a00",
+      "se_author_8a5d2e25a01aa4b6626b_a00",
+      "se_author_9e05da7b7edee218ff6d_a00",
+      "se_author_30aaeab1c360ef8ebac9_a00",
+      "pelic_student_e067cb6324db7cc3ab3e_e00",
+      "pelic_student_67066586320fab7e96db_e00",
+      "pelic_student_ca2826bc81dd76502ae7_e00",
+      "pelic_student_d61c412f324b87c3ebe8_e00",
+      "pelic_student_e7a4901d3baca2e45808_e00"
+    ]
+  },
+  "planned_pangram_credits_breakdown": {
+    "rq1_e2_solo_windows": 2700,
+    "rq1_e2_whole_doc_paired_max": 1350,
+    "rq1_e1_solo_windows": 720,
+    "rq2_se_e2_and_e1": 3900,
+    "rq2_pelic_e2_and_e1": 3375,
+    "aitdna_362_exact": 1671,
+    "aitdna_362_line_cap": 1850,
+    "cross_editor_gpt_and_qwen_e2": 2730,
+    "rule_breakers_complete_and_rewrite": 2730,
+    "replay_extra_samples": 990,
+    "replay_red_team": 720,
+    "version_sentinels_7_batches": 245
+  },
+  "planned_main_study_pangram_credits_upper": 21131,
+  "approved_main_study_pangram_cap": 21310,
+  "elapsed_s": 62.4
+}

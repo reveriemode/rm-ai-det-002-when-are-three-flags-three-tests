@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-29T15:35:53Z",
+  "locked_units": 680,
+  "dropped_and_replaced_units": 4,
+  "total_pangram_credits": 840,
+  "total_edit_chars": 487904,
+  "planned_sapling_usd": 2.4395,
+  "e2_system_prompt_sha256": "f222fe6b3845befe8e0652f1e5ea90de978261340c780dee5a5f8d62d8a2bd42",
+  "claim_check_system_prompt_sha256": "a2751735a3a0be03bdad22c6049e66eabb5b6e27e2b6e1a7b6a1cad0833215c5",
+  "source_manifest_sha256": "145cfc31b29d7a18b069914488be504fb2f8bf6d315b8a645b0e971e8af5e84a",
+  "manifest_jsonl_sha256": "45afc403a71dee1f8d5e5815c30b71a223a1909a016f6d47f8e75449440a9faf",
+  "edits_e2_jsonl_sha256": "58678f5e8735e3ce12bba13d7fc727a4533e9100e542a6bb83ddb14fafcee162",
+  "edits_jsonl_sha256": "58678f5e8735e3ce12bba13d7fc727a4533e9100e542a6bb83ddb14fafcee162"
+}

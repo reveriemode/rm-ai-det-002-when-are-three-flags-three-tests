@@ -21,7 +21,7 @@ def main() -> None:
     u150 = json.loads((ROOT / "results/main/untouched_solo_150_summary.json").read_text(encoding="utf-8"))
     kt = json.loads((ROOT / "results/kill_test/report.json").read_text(encoding="utf-8"))
     observation = json.loads(
-        (ROOT / "results/main/cold_review_observation_audit.json").read_text(encoding="utf-8")
+        (ROOT / "results/main/sapling_source_group_audit.json").read_text(encoding="utf-8")
     )
 
     checks: list[tuple[str, str, bool]] = []

@@ -36,14 +36,14 @@ The 129 usable groups are: Helsinki 16, PMC 17, Stack Exchange 57, PELIC 39. Usi
 | PELIC | 19.49 | [12.82, 26.67] |
 | Equal-weight pooled | 15.63 | [12.43, 18.75] |
 
-Pooled weighting assigns equal weight to each retained group, not to each row. These intervals do not repair small selected slices, unequal source sizes, coupled model, prompt, and pipeline conditions, protocol attrition, or selection after other protocol inspection. A negative difference remains possible in each source; PELIC includes a retained zero-count. The appendix `app:matched_score_audit` supplies the complete inventory and exclusions. The generated JSON is `results/main/cold_review_observation_audit.json`.
+Pooled weighting assigns equal weight to each retained group, not to each row. These intervals summarize resampling variability over the retained source groups rather than population-level writer risk. Appendix `app:matched_score_audit` supplies the complete inventory and exclusions, and the generated JSON is `results/main/sapling_source_group_audit.json`.
 
 To rerun the audit with separately retained local score rows:
 
 ```bash
 uv run --offline python scripts/06_audit_observation_level_002.py \
   --scores <LOCAL_SCORES_DIR> \
-  --output results/main/cold_review_observation_audit.json
+  --output results/main/sapling_source_group_audit.json
 ```
 
 The auditor saves both score-file SHA-256 hashes in the JSON. It does not repair joined offsets, reconstruct missing source text, or supply held-out ROC/PR evaluation. A valid audit rerun must reproduce the 129-group and 5,762-crosslinked-row counts and identity exclusions, not merely equal arm totals.
@@ -74,4 +74,4 @@ tectonic --keep-logs --keep-intermediates main.tex
 pdftotext -layout main.pdf main.txt
 ```
 
-Run Tectonic from `paper/`. If its dependency cache is empty, it may download public font packages. `pdftotext` comes from Poppler. Rebuild the standalone arXiv archive only as a separate, explicitly checked artifact update; no archive is published by these commands.
+Run Tectonic from `paper/`. If its dependency cache is empty, it may download public font packages. `pdftotext` comes from Poppler.

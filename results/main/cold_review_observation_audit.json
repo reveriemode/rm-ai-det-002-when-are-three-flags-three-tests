@@ -1,0 +1,307 @@
+{
+  "status": "PARTIAL: retained observation-level scores support bounded source-group diagnostics; raw commercial responses and joined-text reconstruction are not established by this artifact",
+  "input_type": "Processed per-call score records with edited-text hashes and source lineage. These are not raw commercial request/response archives.",
+  "input_sha256": {
+    "pangram_main_9780.jsonl": "8f44ba1eceb7121c64220c42f21bd8b608a2d4c580094d05faca9a7137e63aaa",
+    "sapling_main_14175.jsonl": "1db8c5f594a49ea5b8626bd21334ff4dbbcc554d191fc4336d9098464684bb1d"
+  },
+  "audit_code_and_inputs_sha256": "d119816f8d8fd656b5aa7bee8230c0f53d285ae544f1b34ce7440dd43e24cbac",
+  "free_parameters": {
+    "estimand": "Equal-weight mean within-source-group E2-minus-E1 difference in Sapling score >= 0.5 rates; constructed scores are not misconduct observations",
+    "detector": "Sapling v20261210 response.score",
+    "score_threshold": 0.5,
+    "source_group_resamples": 4000,
+    "bootstrap_seeds": {
+      "rate_difference": 101,
+      "first_two_position_difference": 103,
+      "pooled_rate_difference": 107
+    }
+  },
+  "retained_row_counts": {
+    "pangram": 9780,
+    "sapling": 14175,
+    "crosslinked_sapling_E1_E2": 5762,
+    "distinct_crosslinked_edited_text_hashes": 5762
+  },
+  "lineage_verification": {
+    "cross_detector_same_text": "Pangram and Sapling rows match on text_sha256, arm, queue_id, and five source-lineage fields; no detector score is used to establish identity",
+    "E1_E2_source_matching": "Arms match on base_unit_id, unit_id, and unit_index. Equal group sizes alone are insufficient; groups with different source-unit sets or protocol positions are excluded without imputation.",
+    "pangram_score_role": "No Pangram score enters the E2-minus-E1 calculations"
+  },
+  "repeated_sentinel_records": {
+    "n_records": 105,
+    "n_distinct_texts": 15,
+    "handling": "Excluded from content-ID crosslinks; saved lineage preserved"
+  },
+  "observable_definitions": {
+    "D_review": "Pangram prediction_short AI or Mixed, a detector label",
+    "D_pangram_strict": "Pangram prediction_short AI, a second detector label",
+    "D_operating_point": "Sapling response.score >= 0.5 on solo edited texts",
+    "H_local_edit": "Protocol-assigned E1/E2 condition, not observed natural collaboration",
+    "P_applicable_policy": "Unobserved. Assessed semester, institution, permitted assistance, and policy are unknown",
+    "A_workflow_action": "Unobserved. No review, sanction, or institutional decision occurred"
+  },
+  "matched_operating_audit": {
+    "scope": "Sapling response.score >= 0.5 on frozen constructed E1/E2 arms. Post-hoc, not a validated authorship or misconduct classifier.",
+    "resampling_unit": "Complete source group, with all source-matched rows retained. This is a linkage and resampling unit, not a count of independent writers or misconduct cases.",
+    "source_group_coverage": {
+      "helsinki": 75,
+      "pelic": 175,
+      "pmc": 75,
+      "se": 200
+    },
+    "excluded_source_group_counts_by_reason": {
+      "helsinki": {
+        "Missing arm or unequal source-group sizes": 59
+      },
+      "pelic": {
+        "Missing arm or unequal source-group sizes": 136
+      },
+      "pmc": {
+        "Missing arm or unequal source-group sizes": 56,
+        "Different source-unit identifiers despite equal row counts": 2
+      },
+      "se": {
+        "Missing arm or unequal source-group sizes": 143
+      }
+    },
+    "source_identity_exclusions": [
+      {
+        "source": "pmc",
+        "group_id": "pmc_D1_p05",
+        "reason": "Different source-unit identifiers despite equal row counts",
+        "e1_sources": [
+          "pmc_D1_p05_w00",
+          "pmc_D1_p05_w01",
+          "pmc_D1_p05_w02",
+          "pmc_D1_p05_w03",
+          "pmc_D1_p05_w04",
+          "pmc_D1_p05_w05",
+          "pmc_D1_p05_w06",
+          "pmc_D1_p05_w07",
+          "pmc_D1_p05_w08",
+          "pmc_D1_p05_w10",
+          "pmc_D1_p05_w11",
+          "pmc_D1_p05_w12",
+          "pmc_D1_p05_w13",
+          "pmc_D1_p05_w14",
+          "pmc_D1_p05_w15",
+          "pmc_D1_p05_w16",
+          "pmc_D1_p05_w17"
+        ],
+        "e2_sources": [
+          "pmc_D1_p05_w00",
+          "pmc_D1_p05_w01",
+          "pmc_D1_p05_w02",
+          "pmc_D1_p05_w03",
+          "pmc_D1_p05_w04",
+          "pmc_D1_p05_w05",
+          "pmc_D1_p05_w06",
+          "pmc_D1_p05_w07",
+          "pmc_D1_p05_w08",
+          "pmc_D1_p05_w09",
+          "pmc_D1_p05_w11",
+          "pmc_D1_p05_w12",
+          "pmc_D1_p05_w13",
+          "pmc_D1_p05_w14",
+          "pmc_D1_p05_w15",
+          "pmc_D1_p05_w16",
+          "pmc_D1_p05_w17"
+        ]
+      },
+      {
+        "source": "pmc",
+        "group_id": "pmc_D1_r2_00",
+        "reason": "Different source-unit identifiers despite equal row counts",
+        "e1_sources": [
+          "pmc_D1_r2_00_w00",
+          "pmc_D1_r2_00_w01",
+          "pmc_D1_r2_00_w02",
+          "pmc_D1_r2_00_w03",
+          "pmc_D1_r2_00_w04",
+          "pmc_D1_r2_00_w05",
+          "pmc_D1_r2_00_w06",
+          "pmc_D1_r2_00_w07",
+          "pmc_D1_r2_00_w08",
+          "pmc_D1_r2_00_w10",
+          "pmc_D1_r2_00_w11",
+          "pmc_D1_r2_00_w12",
+          "pmc_D1_r2_00_w13",
+          "pmc_D1_r2_00_w14",
+          "pmc_D1_r2_00_w15",
+          "pmc_D1_r2_00_w16",
+          "pmc_D1_r2_00_w17"
+        ],
+        "e2_sources": [
+          "pmc_D1_r2_00_w00",
+          "pmc_D1_r2_00_w01",
+          "pmc_D1_r2_00_w02",
+          "pmc_D1_r2_00_w03",
+          "pmc_D1_r2_00_w04",
+          "pmc_D1_r2_00_w05",
+          "pmc_D1_r2_00_w06",
+          "pmc_D1_r2_00_w07",
+          "pmc_D1_r2_00_w09",
+          "pmc_D1_r2_00_w10",
+          "pmc_D1_r2_00_w11",
+          "pmc_D1_r2_00_w12",
+          "pmc_D1_r2_00_w13",
+          "pmc_D1_r2_00_w14",
+          "pmc_D1_r2_00_w15",
+          "pmc_D1_r2_00_w16",
+          "pmc_D1_r2_00_w17"
+        ]
+      }
+    ],
+    "group_count": {
+      "helsinki": 16,
+      "pmc": 17,
+      "se": 57,
+      "pelic": 39
+    },
+    "per_source": {
+      "helsinki": {
+        "n_source_groups": 16,
+        "group_size": [
+          18
+        ],
+        "e1_score_gte_05_rate": 0.05208333333333333,
+        "e2_score_gte_05_rate": 0.11805555555555555,
+        "e2_minus_e1_pp": 6.597222222222222,
+        "e2_minus_e1_source_group_bootstrap_95_ci_pp": [
+          3.4722222222222223,
+          10.069444444444443
+        ],
+        "n_rows_per_arm": 288,
+        "protocol_position_counts_not_text_pairs": {
+          "e1_zero_e2_one": 24,
+          "e1_one_e2_zero": 5,
+          "both": 10,
+          "neither": 249
+        },
+        "first_two_protocol_positions": {
+          "e1_groups_with_any_flag": 1,
+          "e2_groups_with_any_flag": 3,
+          "n_groups": 16,
+          "e2_minus_e1_group_rate_difference_95_ci": [
+            0.0,
+            0.3125
+          ],
+          "definition": "Descriptive first two deterministic protocol positions, not the missing independent-writer replay or a likelihood ratio"
+        }
+      },
+      "pmc": {
+        "n_source_groups": 17,
+        "group_size": [
+          18
+        ],
+        "e1_score_gte_05_rate": 0.08169934640522876,
+        "e2_score_gte_05_rate": 0.14705882352941177,
+        "e2_minus_e1_pp": 6.535947712418301,
+        "e2_minus_e1_source_group_bootstrap_95_ci_pp": [
+          2.287581699346405,
+          11.437908496732026
+        ],
+        "n_rows_per_arm": 306,
+        "protocol_position_counts_not_text_pairs": {
+          "e1_zero_e2_one": 34,
+          "e1_one_e2_zero": 14,
+          "both": 11,
+          "neither": 247
+        },
+        "first_two_protocol_positions": {
+          "e1_groups_with_any_flag": 3,
+          "e2_groups_with_any_flag": 4,
+          "n_groups": 17,
+          "e2_minus_e1_group_rate_difference_95_ci": [
+            -0.11764705882352941,
+            0.23529411764705882
+          ],
+          "definition": "Descriptive first two deterministic protocol positions, not the missing independent-writer replay or a likelihood ratio"
+        }
+      },
+      "se": {
+        "n_source_groups": 57,
+        "group_size": [
+          5
+        ],
+        "e1_score_gte_05_rate": 0.08771929824561403,
+        "e2_score_gte_05_rate": 0.2701754385964912,
+        "e2_minus_e1_pp": 18.24561403508772,
+        "e2_minus_e1_source_group_bootstrap_95_ci_pp": [
+          13.684210526315791,
+          23.157894736842106
+        ],
+        "n_rows_per_arm": 285,
+        "protocol_position_counts_not_text_pairs": {
+          "e1_zero_e2_one": 55,
+          "e1_one_e2_zero": 3,
+          "both": 22,
+          "neither": 205
+        },
+        "first_two_protocol_positions": {
+          "e1_groups_with_any_flag": 8,
+          "e2_groups_with_any_flag": 28,
+          "n_groups": 57,
+          "e2_minus_e1_group_rate_difference_95_ci": [
+            0.22807017543859648,
+            0.47368421052631576
+          ],
+          "definition": "Descriptive first two deterministic protocol positions, not the missing independent-writer replay or a likelihood ratio"
+        }
+      },
+      "pelic": {
+        "n_source_groups": 39,
+        "group_size": [
+          4,
+          5
+        ],
+        "e1_score_gte_05_rate": 0.16153846153846155,
+        "e2_score_gte_05_rate": 0.3564102564102564,
+        "e2_minus_e1_pp": 19.48717948717949,
+        "e2_minus_e1_source_group_bootstrap_95_ci_pp": [
+          12.820512820512823,
+          26.666666666666668
+        ],
+        "n_rows_per_arm": 194,
+        "protocol_position_counts_not_text_pairs": {
+          "e1_zero_e2_one": 40,
+          "e1_one_e2_zero": 2,
+          "both": 29,
+          "neither": 123
+        },
+        "first_two_protocol_positions": {
+          "e1_groups_with_any_flag": 9,
+          "e2_groups_with_any_flag": 20,
+          "n_groups": 39,
+          "e2_minus_e1_group_rate_difference_95_ci": [
+            0.15384615384615385,
+            0.4358974358974359
+          ],
+          "definition": "Descriptive first two deterministic protocol positions, not the missing independent-writer replay or a likelihood ratio"
+        }
+      }
+    },
+    "pooled_matched_e1_e2_difference_pp": 15.633074935400515,
+    "pooled_matched_e1_e2_source_group_bootstrap_95_ci_pp": [
+      12.42894056847545,
+      18.751507321274765
+    ],
+    "pooled_weighting": "Equal weight per retained source group, not per text or source corpus",
+    "protocol_order_note": "Rows align by base_unit_id, then deterministic unit_index. E1/E2 edited texts are not asserted identical, positions are not chronological writing history, and frozen E1/E2 generation rules differ. No likelihood ratio is inferred.",
+    "not_established": [
+      "Five joined PELIC units and nine joined Helsinki/PMC units are not equal-size input units. They must not be exchanged as matched absolute joins.",
+      "Joined whole-document Sapling AUROC and nine-span Pangram location features cannot be reconstructed from these solo-window scores.",
+      "The protocol E1/E2 slots share generators and repeated sources; they do not establish independent-writer escalation.",
+      "Cross-corpus or cross-editor E2/E1 rankings are not genuine-writer estimates.",
+      "Maximum nine-segment Pangram miss rates are not calibrated false-positive guarantees for long-session workflows.",
+      "Kish effective sizes describe a count model, not authors, misconduct observations, or independent students."
+    ]
+  },
+  "not_reconstructed": [
+    "Original five-window writer-feature records, exact two-prior-position intersections, and their projection onto new documents",
+    "E2 joined whole-document location scores and their alignment to Pangram public-window segmentation",
+    "Fresh validation on real writer histories and human semantic-preservation ratings",
+    "No universal escalation, count, span, text-reach, or score rule follows"
+  ]
+}

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or paper in your research, please cite it using the metadata below."
-title: "When Are Three Flags Three Tests? Repeated AI-Detector Flags Within a Paper, Across a Writer's Work, and Across Detectors"
+title: "Dependence in Repeated AI-Detector Flags: A Multi-Level Measurement Study of Documents, Writers, and Detector Pairs"
 type: software
 authors:
   - family-names: "Khan"
@@ -16,7 +16,7 @@ preferred-citation:
     - family-names: "Khan"
       given-names: "Mohammed Sameer"
       affiliation: "Reverie Mode"
-  title: "When Are Three Flags Three Tests? Repeated AI-Detector Flags Within a Paper, Across a Writer's Work, and Across Detectors"
+  title: "Dependence in Repeated AI-Detector Flags: A Multi-Level Measurement Study of Documents, Writers, and Detector Pairs"
   year: 2027
   institution:
     name: "Reverie Mode"

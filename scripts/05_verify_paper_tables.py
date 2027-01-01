@@ -20,6 +20,9 @@ def main() -> None:
     ma = json.loads((ROOT / "results/main/main_analysis_results.json").read_text(encoding="utf-8"))
     u150 = json.loads((ROOT / "results/main/untouched_solo_150_summary.json").read_text(encoding="utf-8"))
     kt = json.loads((ROOT / "results/kill_test/report.json").read_text(encoding="utf-8"))
+    observation = json.loads(
+        (ROOT / "results/main/cold_review_observation_audit.json").read_text(encoding="utf-8")
+    )
 
     checks: list[tuple[str, str, bool]] = []
 
@@ -125,13 +128,75 @@ def main() -> None:
     check_in_tex("Pooled double-flag 302 of 4,502", f"{and_op['all_e2_4502_triggers']} of 4,502")
     check_in_tex("Pooled double-flag 6.71%", fmt_pct(and_op["all_e2_4502_rate"]))
 
-    # 7. Kill-test numbers in Appendix Table
+    # 8. New Sapling source-group audit and explicit exclusions
+    assert observation["status"].startswith("PARTIAL:")
+    matched = observation["matched_operating_audit"]
+    assert observation["free_parameters"]["detector"] == "Sapling v20261210 response.score"
+    assert matched["scope"].startswith("Sapling response.score")
+    assert sum(matched["group_count"].values()) == 129
+    assert observation["retained_row_counts"]["crosslinked_sapling_E1_E2"] == 5_762
+    assert matched["excluded_source_group_counts_by_reason"]["pmc"][
+        "Different source-unit identifiers despite equal row counts"
+    ] == 2
+    source_names = {"helsinki": "Helsinki", "pmc": "PMC", "se": "Stack Exchange", "pelic": "PELIC"}
+    for source, name in source_names.items():
+        block = matched["per_source"][source]
+        low, high = block["e2_minus_e1_source_group_bootstrap_95_ci_pp"]
+        check_in_tex(
+            f"Sapling audit {name}",
+            f"{block['e2_minus_e1_pp']:.2f}~pp [{low:.2f}, {high:.2f}] on {name}",
+        )
+    pooled_low, pooled_high = matched["pooled_matched_e1_e2_source_group_bootstrap_95_ci_pp"]
+    check_in_tex(
+        "Sapling audit pooled interval",
+        f"{matched['pooled_matched_e1_e2_difference_pp']:.2f}~pp "
+        f"[{pooled_low:.2f}, {pooled_high:.2f}]",
+    )
+    count_parts = [
+        f"{matched['group_count'][source]} {name}" for source, name in source_names.items()
+    ]
+    counts = ", ".join(count_parts[:-1]) + ", and " + count_parts[-1]
+    check_in_tex(f"Sapling audit 129 groups: {counts}", f"129 complete groups comprise {counts} groups")
+    first_two = matched["per_source"]
+    position_parts = [
+        f"{first_two[source]['first_two_protocol_positions']['e1_groups_with_any_flag']} versus "
+        f"{first_two[source]['first_two_protocol_positions']['e2_groups_with_any_flag']} on {name}"
+        for source, name in source_names.items()
+    ]
+    first_two_counts = ", ".join(position_parts[:-1]) + ", and " + position_parts[-1]
+    check_in_tex("Protocol-position counts", f"positions number {first_two_counts}")
+    check_in_tex("Sapling not Pangram contrasts", "no Pangram score enters these contrasts")
+    check_in_tex("Matched score audit appendix", "\\label{app:matched_score_audit}")
+
+    expected_mismatches = {
+        "pmc_D1_p05": ("pmc_D1_p05_w10", "pmc_D1_p05_w09"),
+        "pmc_D1_r2_00": ("pmc_D1_r2_00_w08", "pmc_D1_r2_00_w09"),
+    }
+    actual_mismatches = {}
+    for row in observation["matched_operating_audit"]["source_identity_exclusions"]:
+        actual_mismatches[row["group_id"]] = (
+            tuple(sorted(set(row["e1_sources"]) - set(row["e2_sources"]))),
+            tuple(sorted(set(row["e2_sources"]) - set(row["e1_sources"]))),
+        )
+    assert actual_mismatches == {
+        group: ((e1_only,), (e2_only,))
+        for group, (e1_only, e2_only) in expected_mismatches.items()
+    }
+    assert matched["source_group_coverage"] == {
+        "helsinki": 75, "pelic": 175, "pmc": 75, "se": 200,
+    }
+    assert matched["excluded_source_group_counts_by_reason"]["pmc"] == {
+        "Missing arm or unequal source-group sizes": 56,
+        "Different source-unit identifiers despite equal row counts": 2,
+    }
+
+    # 9. Kill-test numbers in Appendix Table
     kt_c = kt["measure_C_flag_clustering"]["flag_review_40x15"]
     check_in_tex("Kill-test Pangram 44 review", f"{kt_c['flagged_units']} ({kt_c['flag_rate']*100:.2f}\\%)")
     kt_b = kt["measure_B_primary_score_clustering"]["primary_40_docs_x_15_windows"]
     check_in_tex("Kill-test Pangram ICC 0.107", f"{kt_b['rho_rank_norm']:.3f}")
 
-    # 8. Affiliation & punctuation hygiene inside main.tex
+    # 10. Affiliation & punctuation hygiene inside main.tex
     for forbidden in ("\u2014", "\u2013"):
         checks.append((f"No unicode dash {forbidden!r}", forbidden, forbidden not in tex))
     check_in_tex("Reverie Mode affiliation", "Reverie Mode")
